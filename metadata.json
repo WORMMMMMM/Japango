@@ -1,0 +1,5 @@
+{
+  "name": "Japango - 日语单词特训",
+  "description": "基于AI的智能日语单词抽查工具。上传PDF讲义，AI自动提取单词生成测验，助你轻松备考。",
+  "requestFramePermissions": []
+}
